@@ -1,6 +1,6 @@
-# Mahazon — Shopping Cart System
+# Emerald — Full-Stack Shopping Cart Web App
 
-Mahazon is a full-featured e-commerce platform built with PHP and MySQL. Designed to support marketplace-style applications, it includes product catalogs, user accounts, shopping carts, secure checkout, order tracking, and an admin dashboard for managing products, categories, users, and orders. Mahazon provides a production-oriented foundation that can be extended toward large-scale, marketplace-like solutions.
+Emerald is a full-featured e-commerce platform built with PHP and MySQL. Designed to support marketplace-style applications, it includes product catalogs, user accounts, shopping carts, secure checkout, order tracking, and an admin dashboard for managing products, categories, users, and orders. Mahazon provides a production-oriented foundation that can be extended toward large-scale, marketplace-like solutions.
 
 ## Features
 - Product listing and categories
